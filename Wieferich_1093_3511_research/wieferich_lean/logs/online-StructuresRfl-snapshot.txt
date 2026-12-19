@@ -1,0 +1,247 @@
+- generic
+  - banner
+    - link "Lean4" [ref=e1]
+      - StaticText "Lean"
+      - StaticText "4"
+    - navigation "Main" [ref=e2]
+      - link "Language" [ref=e22]
+      - link "Tactics" [ref=e23]
+      - link "Playground" [ref=e24]
+        - StaticText "Playground"
+      - link "Academy" [ref=e25]
+      - link "Problems" [ref=e26]
+      - link "Pricing" [ref=e27]
+    - link "Pass · €16" [ref=e3]
+      - StaticText "Pass · €16"
+    - button "Search" [ref=e4]
+      - image
+      - StaticText "Search"
+      - StaticText "⌘K"
+    - button "Switch to dark mode" [ref=e5]
+      - image
+    - link "Sign in" [ref=e6]
+      - StaticText "Sign in"
+  - main
+    - sectionheader
+      - heading "Lean 4 online playground" [level=1, ref=e28]
+      - paragraph
+        - StaticText "Write definitions, evaluate expressions and work through proofs in several scratch files, and share any of them with a link. New to Lean? "
+        - link "Start the free first lesson" [ref=e71]
+        - StaticText " (8 min, no account needed)."
+      - LabelText
+        - StaticText "Examples"
+        - combobox "Examples" [expanded=false, ref=e72]: Open an example…
+          - MenuListPopup
+            - option "Open an example…" [disabled, ref=e97]
+            - group "Programs"
+              - option "Hello, Lean" [ref=e98]
+              - option "A recursive function" [ref=e99]
+              - option "Loops and mutable state" [ref=e100]
+              - option "A main program with IO" [ref=e101]
+              - option "Structures and type classes" [ref=e102]
+              - option "Inductive types and pattern matching" [ref=e103]
+            - group "Proofs"
+              - option "Propositional logic" [ref=e104]
+              - option "Lists by induction" [ref=e105]
+              - option "Arithmetic with omega and decide" [ref=e106]
+              - option "An unfinished proof (see the Goals panel)" [ref=e107]
+      - button "Open .lean" [ref=e29]
+      - button "Share" [ref=e30]
+    - tablist "Scratch files"
+      - tab "Main.lean" [ref=e31]
+      - button "Close Main.lean" [ref=e32]
+      - tab "Standalone.lean" [ref=e33]
+      - button "Close Standalone.lean" [ref=e34]
+      - tab "Orders.lean" [ref=e35]
+      - button "Close Orders.lean" [ref=e36]
+      - tab "RflCore.lean" [ref=e37]
+      - button "Close RflCore.lean" [ref=e38]
+      - tab "RflCore2.lean" [ref=e39]
+      - button "Close RflCore2.lean" [ref=e40]
+      - tab "OrdersRfl.lean" [ref=e41]
+      - button "Close OrdersRfl.lean" [ref=e42]
+      - tab "CommonExponentRfl.lean" [ref=e43]
+      - button "Close CommonExponentRfl.lean" [ref=e44]
+      - tab "StructuresRfl.lean" [selected, ref=e45]
+      - button "Close StructuresRfl.lean" [ref=e46]
+    - generic
+      - StaticText "3 free runs"
+    - button "Full screen" [ref=e7]
+    - button "▶ Run Ctrl ↵" [ref=e8]
+      - StaticText "▶ Run"
+      - StaticText "Ctrl"
+      - StaticText "↵"
+    - code
+      - generic
+        - textbox "Editor content" [ref=e96]
+    - button "Resize code editor. Use the up and down arrow keys, or drag." [ref=e9]
+    - toolbar "Insert a Lean symbol"
+      - StaticText "Type "
+      - code
+      - StaticText " in the editor, or click:"
+      - button "Insert → (implies / function arrow), typed as \\to" [ref=e47]
+      - button "Insert ∀ (for all), typed as \\forall" [ref=e48]
+      - button "Insert ∃ (there exists), typed as \\exists" [ref=e49]
+      - button "Insert ¬ (not), typed as \\not" [ref=e50]
+      - button "Insert ∧ (and), typed as \\and" [ref=e51]
+      - button "Insert ∨ (or), typed as \\or" [ref=e52]
+      - button "Insert ↔ (if and only if), typed as \\iff" [ref=e53]
+      - button "Insert ⟨ (anonymous constructor, open), typed as \\<" [ref=e54]
+      - button "Insert ⟩ (anonymous constructor, close), typed as \\>" [ref=e55]
+      - button "Insert · (focus bullet), typed as \\." [ref=e56]
+      - button "Insert ← (rewrite right-to-left), typed as \\l" [ref=e57]
+      - button "Insert ≤ (less or equal), typed as \\le" [ref=e58]
+      - button "Insert ≥ (greater or equal), typed as \\ge" [ref=e59]
+      - button "Insert ≠ (not equal), typed as \\ne" [ref=e60]
+      - button "Insert λ (lambda), typed as \\fun" [ref=e61]
+      - button "Insert ∘ (compose), typed as \\comp" [ref=e62]
+      - button "Insert α (alpha), typed as \\a" [ref=e63]
+    - tablist
+      - tab "OUTPUT" [selected, ref=e64]
+      - tab "PROBLEMS" [ref=e65]
+      - tab "GOALS" [ref=e66]
+    - tabpanel
+      - StaticText "Compiled without errors."
+      - StaticText "1.5"
+      - StaticText " s · Lean "
+      - StaticText "4.37.1"
+      - paragraph
+    - generic
+      - StaticText "Compiled without errors."
+      - StaticText "Ln "
+      - StaticText "17"
+      - StaticText ", Col "
+      - StaticText "1"
+      - StaticText "695"
+      - StaticText " / 16,000 bytes"
+      - StaticText "Lean 4 · core library"
+    - status
+      - StaticText "Draft saved in this browser"
+    - button "Copy code" [ref=e10]
+    - button "Download .lean" [ref=e11]
+    - paragraph
+      - StaticText "Your files stay in this browser. Without an account you get 10 trial runs, shared with the lessons. A "
+      - link "free account" [ref=e67]
+      - StaticText " gives 40 checks a month and the "
+      - link "Academy Pass" [ref=e68]
+      - StaticText " makes them unlimited."
+    - heading "What runs here" [level=3, ref=e12]
+    - paragraph
+      - StaticText "Lean 4.37.1 with its core library: "
+      - code
+      - StaticText ", "
+      - code
+      - StaticText ", "
+      - code
+      - StaticText ", "
+      - code
+      - StaticText ", "
+      - code
+      - StaticText ", "
+      - code
+      - StaticText ", and the standard tactics such as "
+      - code
+      - StaticText ", "
+      - code
+      - StaticText ", "
+      - code
+      - StaticText " and "
+      - code
+      - StaticText ". Each run has a 15-second limit. "
+      - link "Mathlib" [ref=e69]
+      - StaticText " is not installed."
+    - heading "Reading results" [level=3, ref=e13]
+    - paragraph
+      - strong
+      - StaticText " shows "
+      - code
+      - StaticText " and "
+      - code
+      - StaticText " results. "
+      - strong
+      - StaticText " lists every error and warning with a line to jump to. "
+      - strong
+      - StaticText " works like the infoview in VS Code: after a run, put the cursor on any line of a proof to see the goal at that point."
+    - heading "Your files" [level=3, ref=e14]
+    - paragraph
+      - StaticText "Files are saved in this browser, separately for each account. Double-click a file name to rename it, download it as "
+      - code
+      - StaticText ", or share it: the code travels in the link itself and never reaches our server. A file containing "
+      - code
+      - StaticText " compiles with a warning, which marks an unfinished proof."
+    - generic
+      - heading "Run Lean 4 online" [level=2, ref=e70]
+      - paragraph
+        - StaticText "This playground is an online Lean 4 compiler: type a program or a proof, press Run, and Lean checks it. Start from an example in the menu, or open a code sample from the "
+        - link "language guide" [ref=e73]
+        - link "Academy" [ref=e74]
+        - link "problem set" [ref=e75]
+        - link "programming" [ref=e76]
+      - group
+      - group
+      - group
+      - group
+      - group
+  - contentinfo
+    - link "Lean4" [ref=e15]
+      - StaticText "Lean4"
+    - paragraph
+      - StaticText "A comprehensive learning platform for the Lean 4 programming language and theorem prover."
+    - link "Lean 4 on GitHub" [ref=e16]
+      - image
+      - StaticText "Lean 4 on GitHub"
+    - heading "Learn" [level=4, ref=e17]
+    - list
+      - listitem [level=1]
+        - link "Language Guide" [ref=e77]
+      - listitem [level=1]
+        - link "Tactics Reference" [ref=e78]
+      - listitem [level=1]
+        - link "Lean Playground" [ref=e79]
+      - listitem [level=1]
+        - link "Interactive Academy" [ref=e80]
+      - listitem [level=1]
+        - link "Lean Problems" [ref=e81]
+      - listitem [level=1]
+        - link "Proof Stories" [ref=e82]
+      - listitem [level=1]
+        - link "Pricing" [ref=e83]
+    - heading "Community" [level=4, ref=e18]
+    - list
+      - listitem [level=1]
+        - link "Community Forum" [ref=e84]
+      - listitem [level=1]
+        - link "Lean Zulip" [ref=e85]
+      - listitem [level=1]
+        - link "Official Lean Website" [ref=e86]
+      - listitem [level=1]
+        - link "Mathlib Documentation" [ref=e87]
+    - heading "Site" [level=4, ref=e19]
+    - list
+      - listitem [level=1]
+        - link "About" [ref=e88]
+      - listitem [level=1]
+        - link "Contact" [ref=e89]
+      - listitem [level=1]
+        - link "Editorial Policy" [ref=e90]
+      - listitem [level=1]
+        - link "Your Account" [ref=e91]
+    - heading "Policies" [level=4, ref=e20]
+    - list
+      - listitem [level=1]
+        - link "Privacy Policy" [ref=e92]
+      - listitem [level=1]
+        - link "Terms of Use" [ref=e93]
+      - listitem [level=1]
+        - link "Withdraw from contract" [ref=e94]
+      - listitem [level=1]
+        - link "Legal Notice" [ref=e95]
+- insertion
+  - insertion
+  - Iframe "Advertisement" [ref=e21]
+    - link "SaleSmartly" [ref=e110]
+    - link "130+实时双向翻译，AI辅助聊单" [ref=e112]
+    - link "客户资料还分散在业务员聊天里？统一保存沟通记录，交接更有依据。 SaleSmartly" [ref=e113]
+    - link "打开" [ref=e111]
+    - button [ref=e108]
+    - Iframe [ref=e109]

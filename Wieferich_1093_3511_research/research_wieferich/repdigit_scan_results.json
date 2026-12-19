@@ -1,0 +1,53 @@
+{
+  "space": {
+    "base_min": 2,
+    "base_max": 32,
+    "length_min": 2,
+    "length_max": 8,
+    "digit_c": "1<=c<b",
+    "r_min": 1,
+    "r_max": 12
+  },
+  "unique_candidates": 38880,
+  "prime_candidates": 6504,
+  "max_candidate_p": 13194139533301,
+  "hits": [
+    {
+      "b": 3,
+      "ell": 6,
+      "c": 1,
+      "r": 3,
+      "d": 364,
+      "p": 1093,
+      "actual_order": 364
+    },
+    {
+      "b": 8,
+      "ell": 4,
+      "c": 3,
+      "r": 2,
+      "d": 1755,
+      "p": 3511,
+      "actual_order": 1755
+    },
+    {
+      "b": 8,
+      "ell": 4,
+      "c": 6,
+      "r": 1,
+      "d": 3510,
+      "p": 3511,
+      "actual_order": 1755
+    },
+    {
+      "b": 16,
+      "ell": 3,
+      "c": 4,
+      "r": 1,
+      "d": 1092,
+      "p": 1093,
+      "actual_order": 364
+    }
+  ],
+  "interpretation": "Finite search only; no assertion beyond the listed parameter box."
+}
